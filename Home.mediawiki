@@ -1,0 +1,5 @@
+Welcome to the news-iOS-App wiki!
+
+ownCloud news app is unmaintained at the moment.
+Author moved to NextCloud and continued to develop app.
+This iOS app works pretty well with Nextcloud news app.
